@@ -1,0 +1,21 @@
+pkgbase = mtplayer-daily-without-java
+	pkgdesc = Offers access to the Mediathek of several public tv stations from DE/AT/CH (daily build without bundled Java)
+	pkgver = 22.8.d20261221
+	pkgrel = 1
+	url = https://www.p2tools.de/mtplayer/
+	arch = any
+	license = GPL3
+	depends = ffmpeg
+	depends = java-environment>=17
+	optdepends = vlc: play videos directly from MTPlayer
+	provides = mtplayer
+	conflicts = mtplayer
+	conflicts = mtplayer-daily
+	source = https://www.p2tools.de/download/mtplayer/daily/MTPlayer-22-8__2026.12.21.zip
+	source = mtplayer.desktop
+	source = mtplayer.sh
+	sha256sums = 2931c423b357d58485ce6673deab91aaa0053fcd20e40c309edc8debe2e80639
+	sha256sums = 43e53a319d220e373f245c1e24cc584fa61abad2b36603b348c614e202e8fc12
+	sha256sums = 3d79c56e1a8adaf81e208ac6f11e221e63c44f0bce550259ff817fb8cd1ea80a
+
+pkgname = mtplayer-daily-without-java
