@@ -26,7 +26,7 @@ sha256sums=('2931c423b357d58485ce6673deab91aaa0053fcd20e40c309edc8debe2e80639'
 
 package() {
   install -d "$pkgdir"/opt
-  cp -r "$srcdir"/${_realname} "$pkgdir"/opt
+  cp -R "$srcdir"/${_realname} "$pkgdir"/opt
   install -Dm755 "$srcdir"/mtplayer.sh "$pkgdir"/usr/bin/mtplayer
   install -Dm644 "$srcdir"/mtplayer.desktop \
     "$pkgdir"/usr/share/applications/mtplayer.desktop
